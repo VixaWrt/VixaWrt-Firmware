@@ -17,7 +17,7 @@ Check the underside label and the device information screen. The model number al
 
 ## 2. Verify the download
 
-Use only a firmware asset listed under [Releases](https://github.com/anneykaran-create/VixaWrt-Firmware/releases). If no firmware asset is listed, there is no release to install. GitHub's automatic **Source code** archives contain the guide and are not firmware.
+Use only a firmware asset listed under [Releases](https://github.com/VixaWrt/VixaWrt-Firmware/releases). If no firmware asset is listed, there is no release to install. GitHub's automatic **Source code** archives contain the guide and are not firmware.
 
 1. Extract the release ZIP to a new folder. Do not upload the ZIP to a router.
 2. Open PowerShell in the extracted folder. Run `Get-FileHash -Algorithm SHA256 -Path *.bin,*.trx` and compare the full hash of each image with its entry in `SHA256SUMS`. Stop if a hash differs or is missing.
